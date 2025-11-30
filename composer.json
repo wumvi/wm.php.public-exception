@@ -1,0 +1,16 @@
+{
+  "name": "wumvi/wm.php.public-exception",
+  "version": "v1.0.0",
+  "autoload": {
+    "psr-4": {
+      "Wumvi\\PublicException\\": "src"
+    }
+  },
+  "license": "proprietary",
+  "archive": {
+    "exclude": [
+      "README.md",
+      "dev"
+    ]
+  }
+}
